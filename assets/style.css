@@ -1,0 +1,24 @@
+/* Latar belakang utama gradasi biru gelap ke terang */
+.stApp {
+    background: linear-gradient(135deg, #0B132B 0%, #1C2541 50%, #3A506B 100%);
+    color: #FFFFFF;
+}
+
+/* Kustomisasi kontainer metrik KPI */
+[data-testid="stMetricValue"] {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #48CAE4;
+}
+
+/* Transparansi latar belakang sidebar */
+[data-testid="stSidebar"] {
+    background-color: rgba(11, 19, 43, 0.85);
+    border-right: 1px solid #3A506B;
+}
+
+/* Mempercantik tabel */
+[data-testid="stDataFrame"] {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
